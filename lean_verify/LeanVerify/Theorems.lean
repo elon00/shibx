@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms shibx_reentrancy_blocked
+#print axioms shibx_underpaid_rejected
+#print axioms shibx_zero_owner_rejected
+#print axioms shibx_mint_preserves_cap
+#print axioms shibx_mint_conserves_supply_diff
+end LeanVerify
